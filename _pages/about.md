@@ -42,7 +42,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
     <strong>Zhe Wang</strong>, <a href="https://siqil.github.io" target="_blank">Siqi Liu</a>, <a href="https://cs.sfu.ca/~linyi/" target="_blank">Linyi Li</a><br>
     <em>arXiv preprint, 2026</em> [<a class="small-link" href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a class="small-link" href="files/astrm_slides.pdf" target="_blank">Slides</a>]<br>
     <strong>AS-TRM</strong> adapts supervision to each reasoning step, enabling tiny recursive models to train faster, converge to smaller residuals, and scale better at test time.<br>
-    <span style="font-size:0.8em;color:#8a8f94;">#looped-models&ensp;#curriculum-learning</span>
+    <span style="display:inline-block;margin-top:10px;font-size:0.8em;color:#8a8f94;">#looped-models&ensp;#curriculum-learning</span>
   </div>
 </div>
 
@@ -53,7 +53,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
     <strong>Zhe Wang</strong>, <a href="https://www.sfu.ca/~mat15/" target="_blank">M. A. Tayebi</a><br>
     <em>IEEE BigData 2024</em><br>
     We present <strong>AutoRed</strong>, a red-teaming framework that proactively generates adversarial prompts to challenge LLMs’ refusal strategies and safety alignment.<br>
-    <span style="font-size:0.8em;color:#8a8f94;">#llm-alignment</span>
+    <span style="display:inline-block;margin-top:10px;font-size:0.8em;color:#8a8f94;">#llm-alignment</span>
   </div>
 </div>
 
