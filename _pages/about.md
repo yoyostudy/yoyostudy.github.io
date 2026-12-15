@@ -22,7 +22,7 @@ I am broadly interested in large language models. My current research interests 
 
 - **Looped models & model depth** ([paper](https://arxiv.org/abs/2612.19383), [blog](s5_blog_preview_conclusion.html), [slides](files/astrm_slides.pdf))
 - **Test-time training & continual learning**
-- **Curriculum learning** ([blog](s5_blog_preview_conclusion.html), [slides](files/astrm_slides.pdf))
+- **Curriculum learning** ([paper](https://arxiv.org/abs/2612.19383), [blog](s5_blog_preview_conclusion.html), [slides](files/astrm_slides.pdf))
 - **LLM alignment:** red teaming ([paper](https://ieeexplore.ieee.org/abstract/document/10825267)), potential threats that frontier LLMs may pose to society
 
 Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) on LLM alignment ([paper](https://ieeexplore.ieee.org/abstract/document/10825267)).
