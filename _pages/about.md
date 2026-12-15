@@ -28,11 +28,22 @@ I am broadly interested in large language models. My current research interests 
 Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) on LLM alignment ([paper](https://ieeexplore.ieee.org/abstract/document/10825267)).
 
 # 🔥 News
+- *2026.12*: New preprint on arXiv: [Adaptive Supervision Helps Tiny Recursive Models Learn Better](https://arxiv.org/abs/2612.19383).
 - *2026.11*: Dumped my first blog on model depth: [When Attention Learns Group Composition](s5_blog_preview_conclusion.html).
 - *2026.01*: Completed PhD coursework and breadth exam requirements.
 - *2025.06*: &nbsp;🎉🎉 Participated in a hackathon with developers from my team at SAP about AI model governance.
 
 # 📝 Publications 
+
+<div style="display:flex;gap:12px;align-items:flex-start;margin-bottom:1.5em;">
+  <a href="../images/astrm.png" target="_blank" style="flex-shrink:0;"><img src="../images/astrm.png" alt="AS-TRM: the focus set adapts to the current state" style="width:200px;border-radius:6px;"></a>
+  <div>
+    <strong><a href="https://arxiv.org/abs/2612.19383" target="_blank">Adaptive Supervision Helps Tiny Recursive Models Learn Better</a></strong><br>
+    <strong>Zhe Wang</strong>, Siqi Liu, Linyi Li<br>
+    <em>arXiv preprint, 2026</em> [<a href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a href="https://arxiv.org/pdf/2612.19383" target="_blank">PDF</a>]<br>
+    We introduce <strong>AS-TRM</strong>, a training method for tiny recursive models that uses the outcome of each thinking step to adapt supervision, reducing supervision noise and speeding up convergence. On Sudoku-Extreme, it shapes the recursion to converge to smaller residuals and scale better with more test-time thinking steps.
+  </div>
+</div>
 
 <div style="display:flex;gap:12px;align-items:flex-start;">
   <img src="../images/autored.png" alt="AutoRed" style="width:200px;border-radius:6px;object-fit:cover;">
