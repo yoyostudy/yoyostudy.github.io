@@ -41,7 +41,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
     <strong><a href="https://arxiv.org/abs/2612.19383" target="_blank">Adaptive Supervision Helps Tiny Recursive Models Learn Better</a></strong><br>
     <strong>Zhe Wang</strong>, Siqi Liu, Linyi Li<br>
     <em>arXiv preprint, 2026</em> [<a href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a href="https://arxiv.org/pdf/2612.19383" target="_blank">PDF</a>] [<a href="files/astrm_slides.pdf" target="_blank">Slides</a>]<br>
-    We introduce <strong>AS-TRM</strong>, a training method for tiny recursive models that uses the outcome of each thinking step to adapt supervision, reducing supervision noise and speeding up convergence. On Sudoku-Extreme, it shapes the recursion to converge to smaller residuals and scale better with more test-time thinking steps.
+    <strong>AS-TRM</strong> adapts supervision to each thinking step, so tiny recursive models train faster, converge to smaller residuals, and scale better at test time.
   </div>
 </div>
 
