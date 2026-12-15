@@ -35,25 +35,29 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
 
 # 📝 Publications 
 
-<div style="display:flex;gap:12px;align-items:flex-start;margin-bottom:1.5em;">
-  <a href="../images/astrm.png" target="_blank" style="flex-shrink:0;"><img src="../images/astrm.png" alt="AS-TRM: the focus set adapts to the current state" style="width:200px;border-radius:6px;"></a>
-  <div>
+<div style="display:flex;gap:12px;margin-bottom:1.5em;">
+  <a href="../images/astrm.png" target="_blank" style="flex-shrink:0;align-self:flex-start;"><img src="../images/astrm.png" alt="AS-TRM: the focus set adapts to the current state" style="width:200px;display:block;border-radius:6px;"></a>
+  <div style="display:flex;flex-direction:column;">
+    <div>
     <strong><a href="https://arxiv.org/abs/2612.19383" target="_blank" style="color:#000;">Adaptive Supervision Helps Tiny Recursive Models Learn Better</a></strong><br>
     <strong>Zhe Wang</strong>, <a href="https://siqil.github.io" target="_blank">Siqi Liu</a>, <a href="https://cs.sfu.ca/~linyi/" target="_blank">Linyi Li</a><br>
     <em>arXiv preprint, 2026</em> [<a class="small-link" href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a class="small-link" href="files/astrm_slides.pdf" target="_blank">Slides</a>]<br>
-    <strong>AS-TRM</strong> adapts supervision to each reasoning step, enabling tiny recursive models to train faster, converge to smaller residuals, and scale better at test time.<br>
-    <span style="display:inline-block;margin-top:10px;font-size:0.8em;color:#8a8f94;">#looped-models&ensp;#curriculum-learning</span>
+    <strong>AS-TRM</strong> adapts supervision to each reasoning step, enabling tiny recursive models to train faster, converge to smaller residuals, and scale better at test time.
+    </div>
+    <div style="margin-top:auto;padding-top:8px;font-size:0.8em;line-height:1.1;color:#8a8f94;">#looped-models&ensp;#curriculum-learning</div>
   </div>
 </div>
 
-<div style="display:flex;gap:12px;align-items:flex-start;">
-  <img src="../images/autored.png" alt="AutoRed" style="width:200px;border-radius:6px;object-fit:cover;">
-  <div>
+<div style="display:flex;gap:12px;">
+  <img src="../images/autored.png" alt="AutoRed" style="width:200px;align-self:flex-start;flex-shrink:0;border-radius:6px;object-fit:cover;">
+  <div style="display:flex;flex-direction:column;">
+    <div>
     <strong><a href="https://ieeexplore.ieee.org/abstract/document/10825267" target="_blank" style="color:#000;">AutoRed: Automated Attack Scenario Generation Framework for Red Teaming of LLMs</a></strong><br>
     <strong>Zhe Wang</strong>, <a href="https://www.sfu.ca/~mat15/" target="_blank">M. A. Tayebi</a><br>
     <em>IEEE BigData 2024</em><br>
-    We present <strong>AutoRed</strong>, a red-teaming framework that proactively generates adversarial prompts to challenge LLMs’ refusal strategies and safety alignment.<br>
-    <span style="display:inline-block;margin-top:10px;font-size:0.8em;color:#8a8f94;">#llm-alignment</span>
+    We present <strong>AutoRed</strong>, a red-teaming framework that proactively generates adversarial prompts to challenge LLMs’ refusal strategies and safety alignment.
+    </div>
+    <div style="margin-top:auto;padding-top:8px;font-size:0.8em;line-height:1.1;color:#8a8f94;">#llm-alignment</div>
   </div>
 </div>
 
