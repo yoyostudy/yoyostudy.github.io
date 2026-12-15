@@ -65,6 +65,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
 - *2017.10* **First Prize**, Zhoushan division of the Zhejiang Provincial High School Mathematics Olympiad. -->
 
 # ✍️ Blog
+{: id="-blog"}
 - **[When Attention Learns Group Composition](s5_blog_preview_conclusion.html){:.title-link}**
 
 # 💬 Talks & Presentations
