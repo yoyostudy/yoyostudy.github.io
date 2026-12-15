@@ -40,7 +40,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
   <div>
     <strong><a href="https://arxiv.org/abs/2612.19383" target="_blank">Adaptive Supervision Helps Tiny Recursive Models Learn Better</a></strong><br>
     <strong>Zhe Wang</strong>, Siqi Liu, Linyi Li<br>
-    <em>arXiv preprint, 2026</em> [<a href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a href="https://arxiv.org/pdf/2612.19383" target="_blank">PDF</a>] [<a href="files/astrm_slides.pdf" target="_blank">Slides</a>]<br>
+    <em>arXiv preprint, 2026</em> [<a href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a href="files/astrm_slides.pdf" target="_blank">Slides</a>]<br>
     <strong>AS-TRM</strong> adapts supervision to each reasoning step, enabling tiny recursive models to train faster, converge to smaller residuals, and scale better at test time.
   </div>
 </div>
