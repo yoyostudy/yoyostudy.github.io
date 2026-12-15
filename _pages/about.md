@@ -20,16 +20,16 @@ I'm a 2nd year PhD student in Computer Science at Simon Fraser University, fortu
 
 I am broadly interested in large language models. My current research interests include:
 
-- **Looped models & model depth** ([paper](https://arxiv.org/abs/2612.19383), [blog](s5_blog_preview_conclusion.html))
+- **Looped models & model depth** ([paper](https://arxiv.org/abs/2612.19383){:.small-link}, [blog](s5_blog_preview_conclusion.html){:.small-link})
 - **Test-time training & continual learning**
-- **Curriculum learning** ([paper](https://arxiv.org/abs/2612.19383), [blog](s5_blog_preview_conclusion.html))
-- **LLM alignment:** red teaming ([paper](https://ieeexplore.ieee.org/abstract/document/10825267)), potential threats that frontier LLMs may pose to society
+- **Curriculum learning** ([paper](https://arxiv.org/abs/2612.19383){:.small-link}, [blog](s5_blog_preview_conclusion.html){:.small-link})
+- **LLM alignment:** red teaming ([paper](https://ieeexplore.ieee.org/abstract/document/10825267){:.small-link}), potential threats that frontier LLMs may pose to society
 
-Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) on LLM alignment ([paper](https://ieeexplore.ieee.org/abstract/document/10825267)).
+Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) on LLM alignment ([paper](https://ieeexplore.ieee.org/abstract/document/10825267){:.small-link}).
 
 # 🔥 News
-- *2026.12*: New preprint on arXiv: [Adaptive Supervision Helps Tiny Recursive Models Learn Better](https://arxiv.org/abs/2612.19383).
-- *2026.11*: Dumped my first blog on model depth: [When Attention Learns Group Composition](s5_blog_preview_conclusion.html).
+- *2026.12*: New preprint on arXiv: [Adaptive Supervision Helps Tiny Recursive Models Learn Better](https://arxiv.org/abs/2612.19383){:.news-link}.
+- *2026.11*: Dumped my first blog on model depth: [When Attention Learns Group Composition](s5_blog_preview_conclusion.html){:.news-link}.
 - *2026.01*: Completed PhD coursework and breadth exam requirements.
 - *2025.06*: &nbsp;🎉🎉 Participated in a hackathon with developers from my team at SAP about AI model governance.
 
@@ -40,7 +40,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
   <div>
     <strong><a href="https://arxiv.org/abs/2612.19383" target="_blank" style="color:#000;">Adaptive Supervision Helps Tiny Recursive Models Learn Better</a></strong><br>
     <strong>Zhe Wang</strong>, <a href="https://siqil.github.io" target="_blank">Siqi Liu</a>, <a href="https://cs.sfu.ca/~linyi/" target="_blank">Linyi Li</a><br>
-    <em>arXiv preprint, 2026</em> [<a href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a href="files/astrm_slides.pdf" target="_blank">Slides</a>]<br>
+    <em>arXiv preprint, 2026</em> [<a class="small-link" href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a class="small-link" href="files/astrm_slides.pdf" target="_blank">Slides</a>]<br>
     <strong>AS-TRM</strong> adapts supervision to each reasoning step, enabling tiny recursive models to train faster, converge to smaller residuals, and scale better at test time.<br>
     <span style="font-size:0.8em;color:#8a8f94;">#looped-models&ensp;#curriculum-learning</span>
   </div>
@@ -66,12 +66,12 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
 - *2018.09 - 2022.07*, B.Sc., Mathematics and Applied Mathematics at The Chinese University of Hong Kong, Shenzhen
 
 # 💬 Talks & Presentations
-- *2026.10*, Paper Forward Session, SFU: _Ongoing work on looped models_ ([slides](files/astrm_slides.pdf))
-- *2026.09*, RBC office: _Ongoing work on looped models_ ([slides](files/astrm_slides.pdf))
+- *2026.10*, Paper Forward Session, SFU: _Ongoing work on looped models_ ([slides](files/astrm_slides.pdf){:.small-link})
+- *2026.09*, RBC office: _Ongoing work on looped models_ ([slides](files/astrm_slides.pdf){:.small-link})
 - *2025.06*, AI Lunch and Learn, SAP Canada, Vancouver office: _The Art of LLM Evaluation_
 
 # 📝 Blog
-- [When Attention Learns Group Composition](s5_blog_preview_conclusion.html)
+- **[When Attention Learns Group Composition](s5_blog_preview_conclusion.html){:.title-link}**
 
 # 💻 Internships
 - *2026.01 - 2026.09*, Mitacs Research Intern, RBC Borealis, Canada. Mentored by [Siqi Liu](https://siqil.github.io).

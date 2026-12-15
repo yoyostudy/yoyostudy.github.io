@@ -107,3 +107,14 @@ h1:before, .anchor:before {
     background-color: #00369f;
     font-size: .8em;
 }
+
+/* homepage links: titles black, news links plain, small resource links black with a thin underline */
+.page__content a.title-link { color: #000; }
+.page__content a.news-link { color: inherit; }
+.page__content a.small-link {
+    color: #000;
+    text-decoration: underline;
+    text-decoration-color: #b5babf;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
