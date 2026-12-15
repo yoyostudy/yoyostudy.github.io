@@ -38,7 +38,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
 <div style="display:flex;gap:12px;align-items:flex-start;margin-bottom:1.5em;">
   <a href="../images/astrm.png" target="_blank" style="flex-shrink:0;"><img src="../images/astrm.png" alt="AS-TRM: the focus set adapts to the current state" style="width:200px;border-radius:6px;"></a>
   <div>
-    <strong><a href="https://arxiv.org/abs/2612.19383" target="_blank">Adaptive Supervision Helps Tiny Recursive Models Learn Better</a></strong><br>
+    <strong><a href="https://arxiv.org/abs/2612.19383" target="_blank" style="color:#000;">Adaptive Supervision Helps Tiny Recursive Models Learn Better</a></strong><br>
     <strong>Zhe Wang</strong>, <a href="https://siqil.github.io" target="_blank">Siqi Liu</a>, <a href="https://cs.sfu.ca/~linyi/" target="_blank">Linyi Li</a><br>
     <em>arXiv preprint, 2026</em> [<a href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a href="files/astrm_slides.pdf" target="_blank">Slides</a>]<br>
     <strong>AS-TRM</strong> adapts supervision to each reasoning step, enabling tiny recursive models to train faster, converge to smaller residuals, and scale better at test time.<br>
@@ -49,7 +49,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
 <div style="display:flex;gap:12px;align-items:flex-start;">
   <img src="../images/autored.png" alt="AutoRed" style="width:200px;border-radius:6px;object-fit:cover;">
   <div>
-    <strong><a href="https://ieeexplore.ieee.org/abstract/document/10825267" target="_blank">AutoRed: Automated Attack Scenario Generation Framework for Red Teaming of LLMs</a></strong><br>
+    <strong><a href="https://ieeexplore.ieee.org/abstract/document/10825267" target="_blank" style="color:#000;">AutoRed: Automated Attack Scenario Generation Framework for Red Teaming of LLMs</a></strong><br>
     <strong>Zhe Wang</strong>, <a href="https://www.sfu.ca/~mat15/" target="_blank">M. A. Tayebi</a><br>
     <em>IEEE BigData 2024</em><br>
     We present <strong>AutoRed</strong>, a red-teaming framework that proactively generates adversarial prompts to challenge LLMs’ refusal strategies and safety alignment.<br>
