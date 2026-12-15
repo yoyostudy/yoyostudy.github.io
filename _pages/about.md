@@ -20,9 +20,9 @@ I'm a 2nd year PhD student in Computer Science at Simon Fraser University, fortu
 
 I am broadly interested in large language models. My current research interests include:
 
-- **Looped models & model depth** ([paper](https://arxiv.org/abs/2612.19383), [blog](s5_blog_preview_conclusion.html), [slides](files/astrm_slides.pdf))
+- **Looped models & model depth** ([paper](https://arxiv.org/abs/2612.19383), [blog](s5_blog_preview_conclusion.html))
 - **Test-time training & continual learning**
-- **Curriculum learning** ([paper](https://arxiv.org/abs/2612.19383), [blog](s5_blog_preview_conclusion.html), [slides](files/astrm_slides.pdf))
+- **Curriculum learning** ([paper](https://arxiv.org/abs/2612.19383), [blog](s5_blog_preview_conclusion.html))
 - **LLM alignment:** red teaming ([paper](https://ieeexplore.ieee.org/abstract/document/10825267)), potential threats that frontier LLMs may pose to society
 
 Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) on LLM alignment ([paper](https://ieeexplore.ieee.org/abstract/document/10825267)).
