@@ -64,18 +64,18 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
 <!-- # 🎖 Honors and Awards
 - *2017.10* **First Prize**, Zhoushan division of the Zhejiang Provincial High School Mathematics Olympiad. -->
 
-# 📖 Educations
-- *2025.09 - Present*, Ph.D., Computer Science at Simon Fraser University
-- *2022.09 - 2024.05*, M.Sc., Computer Science at Simon Fraser University
-- *2018.09 - 2022.07*, B.Sc., Mathematics and Applied Mathematics at The Chinese University of Hong Kong, Shenzhen
+# 📝 Blog
+- **[When Attention Learns Group Composition](s5_blog_preview_conclusion.html){:.title-link}**
 
 # 💬 Talks & Presentations
 - *2026.10*, Paper Forward Session, SFU: _Ongoing work on looped models_ ([slides](files/astrm_slides.pdf){:.small-link})
 - *2026.09*, RBC office: _Ongoing work on looped models_ ([slides](files/astrm_slides.pdf){:.small-link})
 - *2025.06*, AI Lunch and Learn, SAP Canada, Vancouver office: _The Art of LLM Evaluation_
 
-# 📝 Blog
-- **[When Attention Learns Group Composition](s5_blog_preview_conclusion.html){:.title-link}**
+# 📖 Educations
+- *2025.09 - Present*, Ph.D., Computer Science at Simon Fraser University
+- *2022.09 - 2024.05*, M.Sc., Computer Science at Simon Fraser University
+- *2018.09 - 2022.07*, B.Sc., Mathematics and Applied Mathematics at The Chinese University of Hong Kong, Shenzhen
 
 # 💻 Internships
 - *2026.01 - 2026.09*, Mitacs Research Intern, RBC Borealis, Canada. Mentored by [Siqi Liu](https://siqil.github.io).

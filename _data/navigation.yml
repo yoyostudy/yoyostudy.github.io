@@ -16,11 +16,11 @@ main:
   # - title: "Honors and Awards"
   #   url: "/#-honors-and-awards"
 
-  - title: "Educations"
-    url: "/#-educations"
-
   - title: "Talks & Presentations"
     url: "/#-talks--presentations"
+
+  - title: "Educations"
+    url: "/#-educations"
 
   - title: "Internships"
     url: "/#-internships"
