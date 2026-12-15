@@ -39,7 +39,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
   <a href="../images/astrm.png" target="_blank" style="flex-shrink:0;"><img src="../images/astrm.png" alt="AS-TRM: the focus set adapts to the current state" style="width:200px;border-radius:6px;"></a>
   <div>
     <strong><a href="https://arxiv.org/abs/2612.19383" target="_blank">Adaptive Supervision Helps Tiny Recursive Models Learn Better</a></strong><br>
-    <strong>Zhe Wang</strong>, Siqi Liu, Linyi Li<br>
+    <strong>Zhe Wang</strong>, <a href="https://siqil.github.io" target="_blank">Siqi Liu</a>, <a href="https://cs.sfu.ca/~linyi/" target="_blank">Linyi Li</a><br>
     <em>arXiv preprint, 2026</em> [<a href="https://arxiv.org/abs/2612.19383" target="_blank">arXiv</a>] [<a href="files/astrm_slides.pdf" target="_blank">Slides</a>]<br>
     <strong>AS-TRM</strong> adapts supervision to each reasoning step, enabling tiny recursive models to train faster, converge to smaller residuals, and scale better at test time.<br>
     <span style="font-size:0.8em;color:#8a8f94;">#looped-models&ensp;#curriculum-learning</span>
@@ -50,7 +50,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
   <img src="../images/autored.png" alt="AutoRed" style="width:200px;border-radius:6px;object-fit:cover;">
   <div>
     <strong><a href="https://ieeexplore.ieee.org/abstract/document/10825267" target="_blank">AutoRed: Automated Attack Scenario Generation Framework for Red Teaming of LLMs</a></strong><br>
-    <strong>Zhe Wang</strong>, M. A. Tayebi<br>
+    <strong>Zhe Wang</strong>, <a href="https://www.sfu.ca/~mat15/" target="_blank">M. A. Tayebi</a><br>
     <em>IEEE BigData 2024</em><br>
     We present <strong>AutoRed</strong>, a red-teaming framework that proactively generates adversarial prompts to challenge LLMs’ refusal strategies and safety alignment.<br>
     <span style="font-size:0.8em;color:#8a8f94;">#llm-alignment</span>
@@ -74,7 +74,7 @@ Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) 
 - [When Attention Learns Group Composition](s5_blog_preview_conclusion.html)
 
 # 💻 Internships
-- *2026.01 - 2026.09*, Mitacs Research Intern, RBC Borealis, Canada. Mentored by Siqi Liu.
+- *2026.01 - 2026.09*, Mitacs Research Intern, RBC Borealis, Canada. Mentored by [Siqi Liu](https://siqil.github.io).
 - *2024.09 - 2025.08*, Research and Development Intern, SAP, Canada. Mentored by Millie Lou.
 - *2023.07 - 2023.09*, Machine Learning Research Intern, Hanglok-Tech, China.
 
