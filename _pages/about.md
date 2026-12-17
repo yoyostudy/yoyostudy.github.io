@@ -25,7 +25,7 @@ My research on LLMs centers on two questions.
 **1) What model designs and training algorithms shape LLM behavior?**<br>
 I study Transformer architectures and training algorithms for long-context modeling and continual learning&nbsp;<span style="white-space: nowrap;">[<a class="small-link" href="s5_blog_preview_conclusion.html" title="When Attention Learns Group Composition (blog)" aria-label="1. When Attention Learns Group Composition (blog)">1</a>, <a class="small-link" href="https://arxiv.org/abs/2612.19383" title="Adaptive Supervision Helps Tiny Recursive Models Learn Better (paper)" aria-label="2. Adaptive Supervision Helps Tiny Recursive Models Learn Better (paper)">2</a>]</span>.
 
-**2) Can we use a model’s behavior to reverse engineer and refine its design?**<br>
+**2) Can we reverse engineer and improve a model’s design by analyzing its behavior?**<br>
 I probe frontier LLMs through red teaming&nbsp;<span style="white-space: nowrap;">[<a class="small-link" href="https://ieeexplore.ieee.org/abstract/document/10825267" title="AutoRed: Automated Attack Scenario Generation Framework for Red Teaming of LLMs (paper)" aria-label="3. AutoRed: Automated Attack Scenario Generation Framework for Red Teaming of LLMs (paper)">3</a>]</span> and evaluation.
 
 </div>
