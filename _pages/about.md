@@ -22,7 +22,7 @@ I am broadly interested in LLMs. My research centers on two questions.
 
 <div markdown="1" style="margin-inline-start: clamp(1em, 3vw, 2em);">
 
-**1) How does design shape LLM behavior?**<br>
+**1) What model designs and training algorithms shape LLM behavior?**<br>
 I study Transformer architectures and training algorithms for long-context modeling and continual learning&nbsp;<span style="white-space: nowrap;">[<a class="small-link" href="s5_blog_preview_conclusion.html" title="When Attention Learns Group Composition (blog)" aria-label="1. When Attention Learns Group Composition (blog)">1</a>, <a class="small-link" href="https://arxiv.org/abs/2612.19383" title="Adaptive Supervision Helps Tiny Recursive Models Learn Better (paper)" aria-label="2. Adaptive Supervision Helps Tiny Recursive Models Learn Better (paper)">2</a>]</span>.
 
 **2) What does behavior reveal about design?**<br>
