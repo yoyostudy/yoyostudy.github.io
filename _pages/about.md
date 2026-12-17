@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 I'm a 2nd year PhD student in Computer Science at Simon Fraser University, fortunate to be supervised by Dr. [Linyi Li](https://cs.sfu.ca/~linyi/) in the [Trustworthy AI (TAI) Lab](https://sfu-tai.github.io/). 
 
-I am broadly interested in LLMs and the principles behind them.
+I am broadly interested in LLMs. My research centers on two questions.
 
 <div markdown="1" style="margin-inline-start: clamp(1em, 3vw, 2em);">
 
