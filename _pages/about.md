@@ -18,12 +18,8 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 I'm a 2nd year PhD student in Computer Science at Simon Fraser University, fortunate to be supervised by Dr. [Linyi Li](https://cs.sfu.ca/~linyi/) in the [Trustworthy AI (TAI) Lab](https://sfu-tai.github.io/). 
 
-I am broadly interested in large language models. My current research interests include:
-
-- **Next-generation Transformer architectures and training algorithms** for long-context modeling and continual learning, with a focus on model depth ([blog](s5_blog_preview_conclusion.html){:.small-link}), looped models ([paper](https://arxiv.org/abs/2612.19383){:.small-link}), and curriculum learning ([blog](s5_blog_preview_conclusion.html){:.small-link}, [paper](https://arxiv.org/abs/2612.19383){:.small-link})
+- **Next-generation Transformer architectures and training algorithms** for long-context modeling and continual learning
 - **Reverse engineering frontier LLMs** through red teaming ([paper](https://ieeexplore.ieee.org/abstract/document/10825267){:.small-link}) and evaluation
-
-Before this, I worked with Dr. [Mohammad A. Tayebi](https://www.sfu.ca/~mat15/) on LLM alignment ([paper](https://ieeexplore.ieee.org/abstract/document/10825267){:.small-link}).
 
 # 🔥 News
 - *2026.12*: New preprint on arXiv: [Adaptive Supervision Helps Tiny Recursive Models Learn Better](https://arxiv.org/abs/2612.19383){:.news-link}.
