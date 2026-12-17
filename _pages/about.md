@@ -74,9 +74,7 @@ I’m currently exploring Latent Feedback Transformers, as studied by <a class="
 - **[When Attention Learns Group Composition](s5_blog_preview_conclusion.html){:.title-link}**
 
 # 💬 Talks & Presentations
-- [_AS-TRM_](https://arxiv.org/abs/2612.19383 "Adaptive Supervision Helps Tiny Recursive Models Learn Better"){:.news-link} ([slides](files/astrm_slides.pdf){:.small-link})
-  - *2026.10*, Paper Forward Session, SFU
-  - *2026.09*, RBC office
+- *2026.10*, Paper Forward Session, SFU and RBC office: [_AS-TRM_](https://arxiv.org/abs/2612.19383 "Adaptive Supervision Helps Tiny Recursive Models Learn Better"){:.news-link} ([slides](files/astrm_slides.pdf){:.small-link})
 - *2025.06*, AI Lunch and Learn, SAP Canada, Vancouver office: _The Art of LLM Evaluation_
 
 # 📖 Education
