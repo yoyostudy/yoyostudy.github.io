@@ -30,7 +30,7 @@ I probe frontier LLMs through red teaming&nbsp;<span style="white-space: nowrap;
 
 </div>
 
-I’m currently exploring the Latent Feedback Transformer studied by <a class="small-link" href="https://arxiv.org/abs/2611.20404" title="Latent Feedback Is a Compute and Data Amplifier" style="white-space: nowrap;">Huang et al. (2026)</a> and the Full-Bandwidth Transformer introduced by <a class="small-link" href="https://arxiv.org/abs/2608.08888" title="Full-Bandwidth Transformer" style="white-space: nowrap;">Xi Wang et al. (2026)</a>.
+I’m currently exploring Latent Feedback Transformers, as studied by <a class="small-link" href="https://arxiv.org/abs/2608.08888" title="Full-Bandwidth Transformer" style="white-space: nowrap;">Xi Wang et al. (2026)</a> and <a class="small-link" href="https://arxiv.org/abs/2611.20404" title="Latent Feedback Is a Compute and Data Amplifier" style="white-space: nowrap;">Huang et al. (2026)</a>.
 
 # 🔥 News
 - *2026.12*: New preprint on arXiv: [Adaptive Supervision Helps Tiny Recursive Models Learn Better](https://arxiv.org/abs/2612.19383){:.news-link}.
