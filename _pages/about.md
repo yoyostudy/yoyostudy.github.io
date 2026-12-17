@@ -18,10 +18,13 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 I'm a 2nd year PhD student in Computer Science at Simon Fraser University, fortunate to be supervised by Dr. [Linyi Li](https://cs.sfu.ca/~linyi/) in the [Trustworthy AI (TAI) Lab](https://sfu-tai.github.io/). 
 
-I am broadly interested in
+I am broadly interested in LLMs and the principles behind them.
 
-- **Next-generation Transformer architectures and training algorithms** for long-context modeling and continual learning
-- **Reverse engineering frontier LLMs** through red teaming ([paper](https://ieeexplore.ieee.org/abstract/document/10825267){:.small-link}) and evaluation
+**1) How does design shape LLM behavior?**<br>
+I study Transformer architectures and training algorithms for long-context modeling and continual learning.
+
+**2) What does behavior reveal about design?**<br>
+I probe frontier LLMs through red teaming ([paper](https://ieeexplore.ieee.org/abstract/document/10825267){:.small-link}) and evaluation.
 
 Currently, I find LFT an interesting architecture.
 
