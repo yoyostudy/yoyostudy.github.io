@@ -74,8 +74,8 @@ I’m currently exploring Latent Feedback Transformers, as studied by <a class="
 - **[When Attention Learns Group Composition](s5_blog_preview_conclusion.html){:.title-link}**
 
 # 💬 Talks & Presentations
-- *2026.10*, Paper Forward Session, SFU: _Ongoing work on looped models_ ([slides](files/astrm_slides.pdf){:.small-link})
-- *2026.09*, RBC office: _Ongoing work on looped models_ ([slides](files/astrm_slides.pdf){:.small-link})
+- *2026.10*, Paper Forward Session, SFU: _AS-TRM_ ([slides](files/astrm_slides.pdf){:.small-link})
+- *2026.09*, RBC office: _AS-TRM_ ([slides](files/astrm_slides.pdf){:.small-link})
 - *2025.06*, AI Lunch and Learn, SAP Canada, Vancouver office: _The Art of LLM Evaluation_
 
 # 📖 Education
