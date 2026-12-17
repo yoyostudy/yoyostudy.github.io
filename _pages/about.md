@@ -30,7 +30,7 @@ I probe frontier LLMs through red teaming&nbsp;<span style="white-space: nowrap;
 
 </div>
 
-Currently, I find LFT&nbsp;<span style="white-space: nowrap;">[<a class="small-link" href="https://arxiv.org/abs/2611.20404" title="Huang et al., Latent Feedback Is a Compute and Data Amplifier (paper)" aria-label="4. Huang et al., Latent Feedback Is a Compute and Data Amplifier (paper)">4</a>]</span> an interesting architecture.
+I’m currently interested in the latent feedback Transformer (LFT) studied by <a class="small-link" href="https://arxiv.org/abs/2611.20404" title="Latent Feedback Is a Compute and Data Amplifier" style="white-space: nowrap;">Huang et al. (2026)</a>.
 
 # 🔥 News
 - *2026.12*: New preprint on arXiv: [Adaptive Supervision Helps Tiny Recursive Models Learn Better](https://arxiv.org/abs/2612.19383){:.news-link}.
