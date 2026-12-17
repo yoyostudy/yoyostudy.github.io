@@ -18,6 +18,8 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 I'm a 2nd year PhD student in Computer Science at Simon Fraser University, fortunate to be supervised by Dr. [Linyi Li](https://cs.sfu.ca/~linyi/) in the [Trustworthy AI (TAI) Lab](https://sfu-tai.github.io/). 
 
+I am broadly interested in large language models, and currently I am focusing on two research directions.
+
 - **Next-generation Transformer architectures and training algorithms** for long-context modeling and continual learning
 - **Reverse engineering frontier LLMs** through red teaming ([paper](https://ieeexplore.ieee.org/abstract/document/10825267){:.small-link}) and evaluation
 
