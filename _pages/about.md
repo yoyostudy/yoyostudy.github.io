@@ -33,7 +33,7 @@ I probe frontier LLMs through red teaming&nbsp;<span style="white-space: nowrap;
 I’m currently exploring Latent Feedback Transformers, as studied by <a class="small-link" href="https://arxiv.org/abs/2608.08888" title="Full-Bandwidth Transformer" style="white-space: nowrap;">Xi Wang et al. (2026)</a> and <a class="small-link" href="https://arxiv.org/abs/2611.20404" title="Latent Feedback Is a Compute and Data Amplifier" style="white-space: nowrap;">Huang et al. (2026)</a>.
 
 # 🔥 News
-- *2026.12*: [Adaptive Supervision Helps Tiny Recursive Models Learn Better](https://arxiv.org/abs/2612.19383){:.news-link style="color: #185a91; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px;"} accepted by ICLR 2027.
+- *2026.12*: [AS-TRM](https://arxiv.org/abs/2612.19383 "Adaptive Supervision Helps Tiny Recursive Models Learn Better"){:.news-link} accepted by ICLR 2027.
 - *2026.11*: Dumped my first blog on model depth: [When Attention Learns Group Composition](s5_blog_preview_conclusion.html){:.news-link}.
 - *2026.01*: Completed PhD coursework and breadth exam requirements.
 - *2025.06*: &nbsp;🎉🎉 Participated in a hackathon with developers from my team at SAP about AI model governance.
